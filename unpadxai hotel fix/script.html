@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Data Pengunjung Hotel</title>
+
+  <!-- Hubungkan CSS -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- ========== HALAMAN LOGIN ========== -->
+  <div class="card" id="loginCard">
+    <h2>🔒 Akses Petugas</h2>
+    <form id="loginForm">
+      <label for="passwordInput">Masukkan Password</label>
+      <input type="password" id="passwordInput" placeholder="Ketik password..." required />
+      <button type="submit">Masuk</button>
+    </form>
+    <p id="loginStatus" class="status"></p>
+  </div>
+
+  <!-- ========== HALAMAN FORM UTAMA ========== -->
+  <div class="card" id="mainCard" style="display:none;">
+    <h2>📋 Form Data Pengunjung Hotel</h2>
+    <form id="dataForm">
+      <label for="timestamp">Waktu</label>
+      <input type="text" id="timestamp" readonly />
+
+      <label for="nama">Nama Pengunjung</label>
+      <input type="text" id="nama" placeholder="Masukkan nama" required />
+
+      <label for="hotel">Nama Hotel</label>
+      <input type="text" id="hotel" placeholder="Masukkan nama hotel" required />
+
+      <button type="submit">Kirim Data</button>
+    </form>
+    <p id="status" class="status"></p>
+  </div>
+
+  <!-- Hubungkan JavaScript -->
+  <script src="script.js"></script>
+</body>
+</html>
